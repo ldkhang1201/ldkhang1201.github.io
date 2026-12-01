@@ -1,0 +1,11 @@
+<ul class="contact">
+  <li>Email: <a data-c="bW9jLmxpYW1nQDEwMjFnbmFoa2Rs" data-p="mailto:">enable JavaScript to view</a></li>
+  <li>Phone: <a data-c="NzU3IDEzOSA5NDkgNDgr" data-p="tel:">enable JavaScript to view</a></li>
+</ul>
+<script>
+  document.querySelectorAll("a[data-c]").forEach(function (a) {
+    var v = atob(a.dataset.c).split("").reverse().join("");
+    a.href = a.dataset.p + v.replace(/\s/g, "");
+    a.textContent = v;
+  });
+</script>
