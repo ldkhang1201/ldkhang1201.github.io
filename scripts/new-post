@@ -4,6 +4,7 @@ set -euo pipefail
 title="$*"
 slug=$(printf '%s' "$title" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-+|-+$//g')
 dir="$(cd "$(dirname "$0")/.." && pwd)/_posts"
+mkdir -p "$dir"
 file="$dir/$(date +%Y-%m-%d)-$slug.md"
 [ ! -e "$file" ] || { echo "exists: $file" >&2; exit 1; }
 printf -- '---\nlayout: post\ntitle: %s\n---\n\n' "$title" > "$file"
