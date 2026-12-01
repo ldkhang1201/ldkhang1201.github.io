@@ -1,6 +1,6 @@
-# My Blog
+# Khang Le Duy
 
-Minimal Jekyll blog for GitHub Pages, styled after [Bear Blog](https://bearblog.dev)'s default theme.
+Minimal Jekyll blog for GitHub Pages.
 
 ## Write
 
