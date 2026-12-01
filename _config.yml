@@ -1,0 +1,13 @@
+title: My Blog
+description: A simple blog.
+url: ""
+baseurl: ""
+permalink: /blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
